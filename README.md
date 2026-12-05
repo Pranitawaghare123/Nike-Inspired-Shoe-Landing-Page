@@ -1,16 +1,26 @@
-# React + Vite
+# Nike-Inspired Shoe Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and minimal shoe landing page inspired by Nike's footwear website, built using React.
 
-Currently, two official plugins are available:
+## About the Project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This project focuses on creating a clean and visually appealing shoe shopping landing page. It features a hero section showcasing a product, navigation menu, login button, shopping call-to-action buttons, and marketplace availability.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Clean and modern landing page UI
+- Navigation menu
+- Product showcase section
+- Shop Now and Category buttons
+- Marketplace availability section
 
-## Expanding the ESLint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React.js
+- HTML5
+- CSS3
+- JavaScript
+
+## Purpose
+
+Built as a frontend development practice project to improve React skills and UI development.
